@@ -9,7 +9,13 @@ Welcome to the Overriding-DoPeek-for-CoDel-and-FqCoDel-in-ns-3 wiki!
 6. Created Readme.
 
 ## Week 2 Task Done
-1. Contacted with ns3 developers.
+1. Contacted ns3 developers.
 2. Discussed the problems we faced.
 3. Worked on CoDel solution.
 4. Created Test for Peek in CoDel.
+
+## Week 3 Task Done
+1. Think of various solutions for the assignment task.
+2. Develop test cases for all the solutions for validation
+3. Comes up with a final solution for Peek() in CoDel.
+4. Uploaded modified ns3-dev at GitHub
