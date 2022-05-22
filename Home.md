@@ -22,5 +22,5 @@ Welcome to the Overriding-DoPeek-for-CoDel-and-FqCoDel-in-ns-3 wiki!
 5. Uploaded modified ns3-dev with DoPeek() for CoDel added.
 
 ## Week 4 Task done
-1. Updated and uploaded the final test cases for CoDel.
+1. Update and upload the final test cases for CoDel.
 2. Design a solution for Fq-CoDel.
