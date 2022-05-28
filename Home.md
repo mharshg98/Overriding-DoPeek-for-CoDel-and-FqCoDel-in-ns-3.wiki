@@ -24,3 +24,4 @@ Welcome to the Overriding-DoPeek-for-CoDel-and-FqCoDel-in-ns-3 wiki!
 ## Week 4 Task done
 1. Update and upload the final test cases for CoDel.
 2. Design a solution for Fq-CoDel.
+3. Modify the peek_queue(Internal queue) with std::list
